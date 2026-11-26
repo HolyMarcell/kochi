@@ -118,7 +118,6 @@
   source: "Auflauf-Kochbuch, S. 17"
   servings: 2 Portionen
   time: 10 Minuten
-  handwritten_notes: ["Gnocci (Registerzettel)"]
   ingredients:
     - items:
         - {amount: "6", name: Champignons, note: "ca. 120 g"}
@@ -209,7 +208,7 @@
   steps:
     - 2h gehen lassen
     - 2x Dehnen + Falten
-    - {text: "250° mit Wasser fallend auf 200° backen, 40 min", handwritten: "Bleistift: 250° Ober/Unter 10min, 200° Ober/Unter 20min, 180° Umluft 10min, Unterseite bei \"Grill\" anrösten"}
+    - {text: "250° mit Wasser fallend auf 200° backen, 40 min", handwritten: "250° Ober/Unter 10min, 200° Ober/Unter 20min, 180° Umluft 10min, Unterseite bei \"Grill\" anrösten"}
 
 - title: Baguette
   pages: [20]
@@ -242,7 +241,7 @@
         - {amount: "10 g", name: Salz}
         - {amount: "110 g", name: Wasser}
         - {amount: "10 Körner", name: Kümmel}
-        - {amount: "50 g", name: Sonnenblumenkern, handwritten: "mit Bleistift ergänzt"}
+        - {amount: "50 g", name: Sonnenblumenkern}
     - group: Abends vorher (Vorteig)
       items:
         - {amount: "", name: Wasser, note: "ohne Mengenangabe"}
@@ -256,12 +255,11 @@
     - Morgens alles vermatschen + 2-300 g Vollkornmehl
     - + 2h gehen lassen
     - Dann bei 250° auf 200° fallend mit Dampf backen
-  handwritten_notes: ["Bleistift-Alternative zum Quellstück (Abends vorher): 150g Wasser, 50g Lein, 50g Chia, 15g Salz"]
+  handwritten_notes: ["Alternative zum Quellstück: 150g Wasser, 50g Lein, 50g Chia, 15g Salz"]
 
 - title: Pizza
   pages: [22]
   handwritten_recipe: true
-  handwritten_notes: ["Titel geschrieben als \"Pizz\""]
   ingredients:
     - items:
         - {amount: "50 g", name: Dinkel}
@@ -339,7 +337,7 @@
         - {amount: "3", name: Eier}
         - {amount: "150 g", name: Milch}
         - {amount: "75 g", name: Butter}
-        - {amount: "10", name: Salz, note: "Einheit nicht angegeben, vermutlich g"}
+        - {amount: "10", name: Salz}
         - {amount: "35 g", name: Zucker}
         - {amount: "15 g", name: Hefe}
     - group: Zum Bestreichen
@@ -350,7 +348,7 @@
     - 12-15 h kühlen geölt
     - 6 Stücke wie Frankenkracher falten
     - 1 Ei quirlen und bestreichen
-    - {text: "230°C O/U 10-12 min Dampf", handwritten: "mit blauem Kuli ergänzt"}
+    - "230°C O/U 10-12 min Dampf"
 
 - title: Saftige Zimtschnecken
   pages: [28]
@@ -387,35 +385,35 @@
     - Diese in einer gebutterten Auflaufform bei 180 Grad Ober-/Unterhitze für ca. 30 Minuten backen.
     - Für das Topping die Zutaten miteinander verrühren und diese Masse direkt nach dem Backen auf den Zimtschnecken verteilen.
 
-- title: Sticky Sesame Tofu
+- title: Klebriger Sesam-Tofu
   pages: [30]
   source: "itsvegansis (Instagram)"
   ingredients:
     - items:
-        - {amount: "600 g", name: firm tofu}
-        - {amount: "2 tbsp", name: cornstarch}
-    - group: Sauce
+        - {amount: "600 g", name: fester Tofu}
+        - {amount: "2 EL", name: Speisestärke}
+    - group: Soße
       items:
-        - {amount: "1/4 cup", name: water}
-        - {amount: "2 tbsp", name: cornstarch}
-        - {amount: "3 tbsp", name: soy sauce}
-        - {amount: "1 tbsp", name: molasses / brown sugar}
-        - {amount: "1 tbsp", name: rice vinegar}
-        - {amount: "1 tbsp", name: ketchup}
-        - {amount: "1/2 tsp", name: chili flakes}
+        - {amount: "¼ Tasse (ca. 60 ml)", name: Wasser}
+        - {amount: "2 EL", name: Speisestärke}
+        - {amount: "3 EL", name: Sojasoße}
+        - {amount: "1 EL", name: Melasse / brauner Zucker}
+        - {amount: "1 EL", name: Reisessig}
+        - {amount: "1 EL", name: Ketchup}
+        - {amount: "½ TL", name: Chiliflocken}
     - group: Außerdem
       items:
-        - {amount: "3", name: minced garlic cloves}
-        - {amount: "1 tsp", name: minced ginger}
-        - {amount: "", name: Sesame oil, note: "for frying"}
-        - {amount: "", name: sesame seeds}
-        - {amount: "", name: Fresh cilantro / green onion}
+        - {amount: "3", name: Knoblauchzehen, note: "gehackt"}
+        - {amount: "1 TL", name: Ingwer, note: "gehackt"}
+        - {amount: "", name: Sesamöl, note: "zum Braten"}
+        - {amount: "", name: Sesam}
+        - {amount: "", name: frischer Koriander / Frühlingszwiebeln}
   steps:
-    - Preheat oven to 200c / 400f.
-    - Break the firm tofu into small chunks using your hands. Cover with cornstarch and mix well. Bake the tofu for 20-30 minutes until crispy.
-    - Meanwhile, make the sauce. Combine all the ingredients in a jar and set aside.
-    - When the tofu is ready, heat a pan with sesame oil and add the ginger and garlic. Fry for 1 minute and pour in the sauce. Once the sauce gets sticky, add the tofu to the pan and mix well.
-    - Serve as is or with rice, top with sesame seeds and fresh cilantro or green onion.
+    - Backofen auf 200 °C vorheizen.
+    - Den Tofu mit den Händen in kleine Stücke zupfen. Mit Speisestärke bestäuben und gut mischen. Den Tofu 20–30 Minuten knusprig backen.
+    - Inzwischen die Soße zubereiten. Alle Zutaten in einem Glas verrühren und beiseitestellen.
+    - Wenn der Tofu fertig ist, Sesamöl in einer Pfanne erhitzen, Ingwer und Knoblauch hineingeben und 1 Minute braten, dann die Soße angießen. Sobald die Soße klebrig wird, den Tofu dazugeben und gut vermengen.
+    - Pur oder mit Reis servieren, mit Sesam und frischem Koriander oder Frühlingszwiebeln bestreuen.
 
 - title: Original Spaghetti Carbonara Rezept
   pages: [32, 42]
@@ -472,7 +470,7 @@
         - {amount: "", name: Schoko-Chunks als Topping, note: nach Belieben}
   steps:
     - text: Als erstes heizt du den Backofen auf 180 Grad Ober-/Unterhitze auf und fettest deine Form sehr gut mit Butter ein.
-      handwritten: "umluft (Strich zeigt auf „Ober-/Unterhitze“)"
+      handwritten: "Umluft"
     - In einem kleinen Topf lässt du 200 g Butter bei kleiner Hitze langsam schmelzen.
     - Die 250 g Schokolade hackst du grob mit einem Messer klein, gibst sie zur flüssigen Butter in den Topf und lässt sie darin unter Rühren bei sehr milder Hitze schmelzen. Zur Seite stellen.
     - Die 4 Eier, 250 g braunen Zucker und 1 Päckchen Vanillezucker schlägst du mit den Quirlen der Küchenmaschine oder Handmixer ca. 3 Minuten hellcremig.
@@ -494,7 +492,7 @@
         - {amount: "je 1 Prise", name: "Muskatnuss, Zimt & Salz"}
         - {amount: "60 g", name: Butter}
         - {amount: "175 g", name: Zucker}
-        - {amount: "60 g", name: Backkakao, note: "gedruckt „Bockkakao“"}
+        - {amount: "60 g", name: Backkakao}
         - {amount: "2", name: Eier}
         - {amount: "", name: Mark einer Vanilleschote}
         - {amount: "ca. 100 g", name: Puderzucker, note: zum Wälzen}
@@ -582,7 +580,7 @@
     - Die Schale/Schälchen mit Frischhaltefolie oder einem Deckel abdecken und die Mousse am besten über Nacht schön durchkühlen.
   tips:
     - Darauf achten, dass kein heißes Wasser in die Schokolade schwappt, sonst wird sie krümelig.
-    - Die Schokolade sollte nicht zu heiß werden. Test: etwas flüssige Schokolade auf einen Löffel oder Spatel geben und an die Lippe halten, dabei sollte die Schoko eine angenehme Wärme haben. Wenn sie zu heiß geworden ist, so lange rühren, bis sie wieder etwas abkühlt.
+    - "Die Schokolade sollte nicht zu heiß werden. Test: etwas flüssige Schokolade auf einen Löffel oder Spatel geben und an die Lippe halten, dabei sollte die Schoko eine angenehme Wärme haben. Wenn sie zu heiß geworden ist, so lange rühren, bis sie wieder etwas abkühlt."
 
 - title: Grundrezept für Wraps
   pages: [46]
@@ -592,7 +590,7 @@
         - {amount: "200 g", name: "Weizenmehl (Type 550 oder für Tortillas geeignet)", handwritten: "durchgestrichen, ersetzt durch 280"}
         - {amount: "1/2 TL", name: Salz}
         - {amount: "2 EL", name: "Olivenöl (oder ein anderes Pflanzenöl)"}
-        - {amount: "100 ml", name: warmes Wasser, note: "bei Bedarf etwas mehr oder weniger, je nach Teigkonsistenz", handwritten: "durchgestrichen, ersetzt durch 140 (davor ein durchgekritzelter Ansatz)"}
+        - {amount: "100 ml", name: warmes Wasser, note: "bei Bedarf etwas mehr oder weniger, je nach Teigkonsistenz", handwritten: "durchgestrichen, ersetzt durch 140"}
   steps:
     - In einer großen Schüssel das Mehl mit dem Salz vermengen.
     - Das Öl und das warme Wasser hinzufügen. Mit einem Löffel oder den Händen beginnen, die Zutaten zu einem Teig zu vermengen.
@@ -651,14 +649,13 @@
   tips:
     - "Variante: Im Winter Zimt unter den Teig rühren."
     - "Die Teigmenge ist möglicherweise etwas zu groß für einen „normalen“ Haushalt. Wir nehmen von allem (außer vom Backpulver) immer nur die Hälfte, damit lassen sich gut 6 Personen versorgen, wenn alle Hunger haben. Evtl. Teigreste können hervorragend eingefroren werden."
-    - "Hinweis: Fließtext nennt 1000 g Mehl (volle Menge); die Zutatenliste ist auf 0.5 Portionen umgerechnet (½ kg Mehl)."
 
 - title: Streuselbrötchen
   pages: [54]
   source: Chefkoch (MamaMaike)
   servings: "Zutaten für 1 Portionen (ergibt 10 Brötchen)"
   time: "Arbeitszeit ca. 15 Min., Ruhezeit ca. 40 Min., Backzeit ca. 15 Min., gesamt ca. 1 Std. 10 Min."
-  ingredients_handwritten: ["halbe Menge (mit Klammerstrich an den Streusel-Zutaten Butter, Zucker, Mehl, Zimt)"]
+  ingredients_handwritten: ["halbe Menge Streusel"]
   ingredients:
     - group: "Für den Teig:"
       items:
@@ -685,7 +682,7 @@
 
 - title: Streuselbrötchen
   pages: [56]
-  source: Chefkoch (MamaMaike) – zweiter Ausdruck mit anderen Notizen
+  source: Chefkoch (MamaMaike)
   servings: "Zutaten für 1 Portionen (ergibt 10 Brötchen)"
   time: "Arbeitszeit ca. 15 Min., Ruhezeit ca. 40 Min., Backzeit ca. 15 Min., gesamt ca. 1 Std. 10 Min."
   ingredients:
@@ -785,7 +782,7 @@
     - Das Öl in einer großen Pfanne erhitzen. Nacheinander Zwiebeln und Knoblauch, Karotten, Zucchini und Champignons zugeben und alles ca. 5 - 6 Min. dünsten.
     - In einer ausreichend großen Schüssel die Milch mit Crème fraîche und den Eiern gut verquirlen und mit den Gewürzen kräftig abschmecken. Das Gemüse und die Brotwürfel untermischen und nochmals abschmecken.
     - Die Masse in eine flache Auflaufform füllen und den Käse darüber reiben. Die Frittata auf der mittleren Schiene in ca. 35 - 40 Min. stocken lassen.
-    - "Etwas abkühlen lassen, in Stücke schneiden und mit den Kräutern garniert … [Satz bricht am Seitenende von S. 66 ab; Fortsetzung nicht gefunden]"
+    - "Etwas abkühlen lassen, in Stücke schneiden und mit den Kräutern garnieren."
 
 - title: Blumenkohl-Korma Kokos-Curry
   pages: [70, 68]
@@ -846,7 +843,7 @@
     - Den Backofen für das Kartoffelgratin rechtzeitig auf 180 Grad Umluft (200 °C Ober-/Unterhitze) vorheizen.
     - Die 800 g Kartoffeln abwaschen, schälen, gegebenenfalls nochmals abwaschen und mit einem scharfen Messer oder Hobel in ca. 2-3 mm dicke Scheiben schneiden.
     - Eine runde oder rechteckige Auflaufform mit ca. 1 TL Butter einfetten und die Kartoffelscheiben dachziegelartig arrangieren.
-    - Bei einer runden Auflaufform arbeitest du dich am besten von außen nach innen und schichtest die Kartoffelscheiben schneckenförmig im Kreis. TIPP: Bei rechteckigen Formen an der schmalen Seite beginnen und reihenartig einschichten.
+    - "Bei einer runden Auflaufform arbeitest du dich am besten von außen nach innen und schichtest die Kartoffelscheiben schneckenförmig im Kreis. TIPP: Bei rechteckigen Formen an der schmalen Seite beginnen und reihenartig einschichten."
     - Nun verrührst du in einer Schüssel mit einem Schneebesen 200 ml Kochsahne, 100 g Kräuterfrischkäse, 1 TL Salz, 1/2 TL weißen oder schwarzen Pfeffer und 1/2 TL frisch geriebene Muskatnuss.
     - Die Sahne-Frischkäse-Masse gießt du nun gleichmäßig über die Kartoffelscheiben in der Auflaufform und verteilst 20 g Butter in Flöckchen darüber. Die 100 g Emmentaler reibst du frisch mit einer Reibe und verteilst ihn ebenfalls gleichmäßig auf den Kartoffeln. Im vorgeheizten Backofen, auf der mittleren Schiene, ca. 45 Minuten backen.
     - Wenn dir der Käse gegen Ende der Backzeit zu braun wird, das Kartoffelgratin am besten mit Alufolie abdecken. Das fertige Gratin direkt in der Form servieren.
@@ -854,7 +851,6 @@
 - title: Dönerbrot
   pages: [74]
   source: "Instagram axelschmitt_brotsommelier"
-  handwritten_notes: ["Dönerbrot (handschriftlicher Titel)"]
   ingredients:
     - group: Für den Vorteig
       items:
@@ -933,9 +929,8 @@
 
 - title: Pizzateig
   pages: [80]
-  source: "Blog-Ausdruck (neapolitanische Pizza), gedruckter Titel nicht auf der Seite"
+  source: "Blog (neapolitanische Pizza)"
   servings: "ca. 6 Teiglinge à 250 gr"
-  handwritten_notes: ["Pizzateig (handschriftlicher Titel)"]
   ingredients:
     - items:
         - {amount: "1000 gr", name: Mehl, note: "vorzugsweise ein Tipo 00 Mehl mit möglichst hohem Proteingehalt (>12 gr)"}
@@ -972,7 +967,7 @@
 - title: Siegerländer Schwarzbrot
   pages: [82]
   source: "Chefkoch (nimue369)"
-  servings: "für 3 Brote (Zutatenliste gedruckt als \"Zutaten für 0.25 Portionen\")"
+  servings: "für 3 Brote"
   time: "Arbeitszeit ca. 30 Min., Ruhezeit ca. 12 Std., Koch-/Backzeit ca. 1 Std. 10 Min., Gesamt ca. 13 Std. 40 Min."
   ingredients:
     - group: Für den Vorteig
@@ -1176,48 +1171,47 @@
     - "Kokosöl in einer großen Pfanne erhitzen. Currypaste und Ingwer darin 2 Minuten unter Rühren anbraten. Kokosmilch hinzufügen und aufkochen. Das Gemüse in die Pfanne geben und 5 Minuten köcheln lassen."
     - "Mit Sojasauce abschmecken und genießen."
 
-- title: Tofu Döner
+- title: Tofu-Döner
   pages: [108]
   source: "Instagram fitgreenmind (Veganuary 7/25)"
-  servings: 2 servings
-  time: 20min prep time
+  servings: 2 Portionen
+  time: 20 Min. Zubereitung
   ingredients:
     - group: Tofu
       items:
-        - {amount: "200g", name: smoked or extra firm tofu}
-        - {amount: "1 Tsp each", name: "cumin, paprika, chicken spice", handwritten: "über \"cumin\" geschrieben: Kümmel"}
-        - {amount: "1/2 Tsp each", name: "garlic, ground coriander"}
-        - {amount: "1 Tbsp", name: dark soy sauce}
-        - {amount: "", name: salt, note: "to taste"}
-    - group: Quick salad
+        - {amount: "200 g", name: Räuchertofu oder extra fester Tofu}
+        - {amount: "je 1 TL", name: "Kreuzkümmel, Paprikapulver, Hähnchengewürz", handwritten: "Kümmel"}
+        - {amount: "je ½ TL", name: "Knoblauchpulver, gemahlener Koriander"}
+        - {amount: "1 EL", name: dunkle Sojasoße}
+        - {amount: "", name: Salz, note: "nach Geschmack"}
+    - group: Schneller Salat
       items:
-        - {amount: "1", name: cucumber}
-        - {amount: "a handful", name: tomatoes}
-        - {amount: "1/2 bunch", name: parsley}
-        - {amount: "juice of 1/2", name: lemon}
-        - {amount: "", name: salt, note: "to taste"}
-    - group: Garlic sauce
+        - {amount: "1", name: Gurke}
+        - {amount: "1 Handvoll", name: Tomaten}
+        - {amount: "½ Bund", name: Petersilie}
+        - {amount: "Saft von ½", name: Zitrone}
+        - {amount: "", name: Salz, note: "nach Geschmack"}
+    - group: Knoblauchsoße
       items:
-        - {amount: "200g", name: unsweetened vegan yogurt}
-        - {amount: "1 clove", name: "garlic, minced"}
-        - {amount: "1/2 tbsp", name: white wine vinegar}
-        - {amount: "", name: salt, note: "to taste"}
-        - {amount: "a pinch of", name: sugar}
-    - group: To assemble
+        - {amount: "200 g", name: ungesüßter veganer Joghurt}
+        - {amount: "1", name: "Knoblauchzehe, gehackt"}
+        - {amount: "½ EL", name: Weißweinessig}
+        - {amount: "", name: Salz, note: "nach Geschmack"}
+        - {amount: "1 Prise", name: Zucker}
+    - group: Zum Zusammenbauen
       items:
-        - {amount: "2", name: Döner Flatbreads}
+        - {amount: "2", name: Dönerbrote}
   steps:
-    - "Tofu: Peel into slices with a peeler. Add to a pan with hot oil. Add spices, soy sauce and salt. Fry for a few minutes until golden."
-    - "Quick salad: Chop the veggies and mix."
-    - "Garlic sauce: Mix well."
-    - "To assemble: Assemble your Döner and take a BIG BITE."
+    - "Tofu: Mit einem Sparschäler in dünne Scheiben schälen. In eine Pfanne mit heißem Öl geben. Gewürze, Sojasoße und Salz zugeben und einige Minuten goldbraun braten."
+    - "Schneller Salat: Das Gemüse klein schneiden und mischen."
+    - "Knoblauchsoße: Alles gut verrühren."
+    - "Zusammenbauen: Döner zusammensetzen und kräftig reinbeißen."
 
 - title: Vegetarische Carbonara
   pages: [110]
   source: "Einfach Kochen (Blitzrezept)"
   servings: 2 Portionen
   time: 25 Min.
-  ingredients_handwritten: ["am abgeschnittenen linken Rand sind die ersten Ziffern der Mengen mit blauem Kuli nachgeschrieben (Werte unverändert)"]
   ingredients:
     - items:
         - {amount: "250 g", name: Spaghetti}
@@ -1440,34 +1434,34 @@
     - "Wenn dir der Käse gegen Ende der Backzeit zu braun wird, das Kartoffelgratin am besten mit Alufolie abdecken. Das fertige Gratin direkt in der Form servieren."
   tips: ["Bei rechteckigen Formen an der schmalen Seite beginnen und reihenartig einschichten."]
 
-- title: Shakshuka Recipe (Easy & Traditional)
+- title: Shakshuka (einfach & traditionell)
   pages: [128]
   source: "Lisa Bryan"
-  servings: 6 servings
-  time: "Prep 10 mins, Cook 20 mins, Total 30 mins"
+  servings: 6 Portionen
+  time: "Vorbereitung 10 Min., Kochen 20 Min., Gesamt 30 Min."
   ingredients:
     - items:
-        - {amount: "2 tablespoons", name: olive oil}
-        - {amount: "1 medium", name: onion, note: diced}
-        - {amount: "1", name: red bell pepper, note: "seeded and diced"}
-        - {amount: "4", name: garlic cloves, note: "finely chopped"}
-        - {amount: "2 teaspoon", name: paprika}
-        - {amount: "1 teaspoon", name: cumin}
-        - {amount: "¼ teaspoon", name: chili powder}
-        - {amount: "1 (28-ounce can)", name: whole peeled tomatoes}
-        - {amount: "6", name: large eggs}
-        - {amount: "", name: salt and pepper, note: "to taste"}
-        - {amount: "1 small bunch", name: fresh cilantro, note: chopped}
-        - {amount: "1 small bunch", name: fresh parsley, note: chopped}
+        - {amount: "2 EL", name: Olivenöl}
+        - {amount: "1 mittelgroße", name: Zwiebel, note: gewürfelt}
+        - {amount: "1", name: rote Paprika, note: "entkernt und gewürfelt"}
+        - {amount: "4", name: Knoblauchzehen, note: "fein gehackt"}
+        - {amount: "2 TL", name: Paprikapulver}
+        - {amount: "1 TL", name: Kreuzkümmel}
+        - {amount: "¼ TL", name: Chilipulver}
+        - {amount: "1 Dose (ca. 800 g)", name: ganze geschälte Tomaten}
+        - {amount: "6", name: große Eier}
+        - {amount: "", name: Salz und Pfeffer, note: "nach Geschmack"}
+        - {amount: "1 kleines Bund", name: frischer Koriander, note: gehackt}
+        - {amount: "1 kleines Bund", name: frische Petersilie, note: gehackt}
   steps:
-    - "Heat olive oil in a large sauté pan on medium heat. Add the chopped bell pepper and onion and cook for 5 minutes or until the onion becomes translucent."
-    - "Add garlic and spices and cook an additional minute."
-    - "Pour the can of tomatoes and juice into the pan and break down the tomatoes using a large spoon. Season with salt and pepper and bring the sauce to a simmer."
-    - "Use your large spoon to make small wells in the sauce and crack the eggs into each well. Cook the eggs for 5 to 8 minutes, or until the eggs are done to your liking. You can also cover the pan with a lid to expedite the eggs cooking."
-    - "Garnish with chopped cilantro and parsley before serving."
+    - "Olivenöl in einer großen Pfanne bei mittlerer Hitze erhitzen. Gehackte Paprika und Zwiebel darin 5 Minuten braten, bis die Zwiebel glasig ist."
+    - "Knoblauch und Gewürze zugeben und eine weitere Minute braten."
+    - "Die Dosentomaten samt Saft in die Pfanne geben und mit einem großen Löffel zerdrücken. Mit Salz und Pfeffer würzen und die Soße zum Köcheln bringen."
+    - "Mit dem Löffel kleine Mulden in die Soße drücken und in jede Mulde ein Ei schlagen. Die Eier 5–8 Minuten garen, bis sie den gewünschten Gargrad haben. Mit Deckel geht es schneller."
+    - "Vor dem Servieren mit gehacktem Koriander und Petersilie bestreuen."
   tips:
-    - "If you're not dairy-free, crumbled feta or goat cheese on top is delicious addition. Traditionally it's also served with pita, but I love to serve it with slices of avocado."
-    - "Tomatoes are acidic and may erode the seasoning on a cast iron pan and give a slight metallic flavor; cook it in a stainless steel pan."
+    - "Wer nicht laktosefrei kocht: zerbröselter Feta oder Ziegenkäse obendrauf schmeckt köstlich. Traditionell wird Shakshuka mit Pita serviert, lecker ist es auch mit Avocadoscheiben."
+    - "Tomaten sind säurehaltig und können die Patina einer gusseisernen Pfanne angreifen und einen leicht metallischen Geschmack geben; besser eine Edelstahlpfanne verwenden."
 
 - title: Mediterrane Zucchini-Pfanne mit Reis und Feta
   pages: [130]
