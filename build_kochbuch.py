@@ -2,10 +2,10 @@
 
 Usage: python3 build_kochbuch.py [rezepte.yaml] [kochbuch.html]
 """
-import sys, yaml, html, pathlib
+import base64, sys, yaml, html, pathlib
 
 BOOK = "Look's Yummy!"
-COVER = (pathlib.Path(__file__).parent / "cover.svg").read_text()
+COVER = base64.b64encode(pathlib.Path(__file__).with_name("cover.jpg").read_bytes()).decode("ascii")
 SRC = sys.argv[1] if len(sys.argv) > 1 else "rezepte.yaml"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "kochbuch.html"
 d = yaml.safe_load(open(SRC))
@@ -106,7 +106,14 @@ pb["_self"] = n; n += 1
 for _, g in BACKEN:
     for i in g: pb[i] = n; n += 1
 
-cover = f'<section class="page cover"><h1>{e(BOOK)}</h1><div class="art">{COVER}</div><p class="sub">Kochen &amp; Backen</p></section>'
+cover = (
+    '<section class="page cover">'
+    '<p class="sub">Kochen &amp; Backen</p>'
+    f'<h1 lang="en">{e(BOOK)}</h1>'
+    f'<img class="art" src="data:image/jpeg;base64,{COVER}" '
+    'alt="Ein australischer Junge winkt im Wald und hält eine Schale Gnocchi in orangefarbener Soße.">'
+    '</section>'
+)
 body = [cover, index_page("Inhalt", "Kochen", KOCHEN, pk,
                    f'<p class="jump"><a href="#backen">Backen – eigenes Verzeichnis<span class="dots"></span><span class="p">{pb["_self"]}</span></a></p>')]
 for gname, g in KOCHEN:
@@ -151,8 +158,14 @@ ul.tips { margin: 0; padding-left: 5mm; font-size: .92em; color: #333; } .steps 
 .idx i { color: #777; font-style: normal; font-size: .9em; } .subt { margin: -1mm 0 2mm; color: #8a4b1f; font-style: italic; }
 .p { font-weight: 600; }
 .jump { margin-top: 8mm; border-top: .3mm solid #e2d5c8; padding-top: 3mm; } .jump a { font-size: 11pt; }
-.cover { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.cover h1 { font-size: 52pt; margin-bottom: 10mm; } .cover .art svg { width: 135mm; height: auto; } .cover .sub { font-size: 16pt; margin-top: 8mm; }
+.cover { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         padding: 16mm; background: #fff4df; color: #193d32; text-align: center; }
+.cover::before { content: ""; position: absolute; inset: 8mm; border: .35mm solid #b97143; pointer-events: none; }
+.cover .sub { margin: 0 0 4mm; color: #834121; font-size: 11pt; font-weight: 700;
+              letter-spacing: .24em; text-transform: uppercase; }
+.cover h1 { font-size: 62pt; font-weight: 700; letter-spacing: -.035em; line-height: 1; margin: 0 0 10mm; }
+.cover .art { display: block; width: 151mm; height: 212mm; object-fit: cover; object-position: center top;
+              border: .35mm solid #b97143; border-radius: 75.5mm 75.5mm 2mm 2mm / 21mm 21mm 2mm 2mm; }
 @media print { body { background: none; } .page { margin: 0; box-shadow: none; } }
 """
 
